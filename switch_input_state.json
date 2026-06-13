@@ -1,0 +1,15 @@
+{
+  "exe_path": "C:\\Users\\aless\\Desktop\\switch_monitor_input\\ControlMyMonitor.exe",
+  "last_value": 15,
+  "dual_mode": true,
+  "monitor1_target": "Primary",
+  "monitor2_target": "Secondary",
+  "monitor1_fisso_value": 15,
+  "monitor1_lavoro_value": 17,
+  "monitor2_fisso_value": 15,
+  "monitor2_lavoro_value": 5,
+  "monitor2_last_value": 15,
+  "enable_tray": true,
+  "start_minimized": false,
+  "start_with_windows": false
+}
